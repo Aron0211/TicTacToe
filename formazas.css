@@ -1,7 +1,14 @@
+*{
+    box-sizing: border-box;
+}
+
+
 body{
     margin: 0;
     padding: 0;
     font-family: 'Outfit', sans-serif;
+    background-color: #1a1a1a;
+    color: white;
 }
 
 main{
@@ -9,7 +16,44 @@ main{
 }
 
 
+#mezok-tarolo{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    width: 300px;
+    margin: auto;
+    
+}
 
+
+
+
+
+#felso-bal{
+    border-top-left-radius: 10px;
+}
+
+#felso-job{
+    border-top-right-radius: 10px;
+}
+
+#also-bal{
+    border-bottom-left-radius: 10px;
+}
+
+#also-job{
+    border-bottom-right-radius: 10px;
+}
+
+
+
+
+
+#mezok-tarolo div{
+    padding: 20px;
+    border: 1px solid white;
+    
+}
 
 #uj{
     margin: 10px;

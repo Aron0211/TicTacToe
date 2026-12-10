@@ -29,19 +29,19 @@ main{
 
 
 
-#felso-bal{
+.felso-bal{
     border-top-left-radius: 10px;
 }
 
-#felso-job{
+.felso-job{
     border-top-right-radius: 10px;
 }
 
-#also-bal{
+.also-bal{
     border-bottom-left-radius: 10px;
 }
 
-#also-job{
+.also-job{
     border-bottom-right-radius: 10px;
 }
 
@@ -55,7 +55,7 @@ main{
     
 }
 
-#uj{
+#gomb{
     margin: 20px;
     padding: 15px;
     border: none;
@@ -66,7 +66,7 @@ main{
 }
 
 
-#uj:hover{
+#gomb:hover{
     background-color: rgb(97, 97, 97);
     color: rgb(255, 255, 255);
 }

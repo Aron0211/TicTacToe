@@ -5,6 +5,7 @@ const mezok = document.getElementsByClassName("mezo");
 const gombElem = document.getElementById("gomb");
 const szoveg = document.querySelector(" main p")
 
+
 for (let index = 0; index < 9; index++) {
     mezok[index].addEventListener("click", kattintas)
 
@@ -21,3 +22,22 @@ function kattintas(event){
     }
     
 }
+
+
+
+
+
+gombElem.addEventListener("click", ujJatekKezdese)
+
+function ujJatekKezdese() {
+    for (let index = 0; index < mezok.length; index++) {
+        mezok[index].textContent = ""
+    }
+
+    adottJatekos = "X"
+    lepesekSzama = 0
+    szoveg.textContent = "Az " + adottJatekos + " játékos következik!"
+}
+
+
+

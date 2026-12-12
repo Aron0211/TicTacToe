@@ -25,7 +25,14 @@ main{
     
 }
 
-
+.mezo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    cursor: pointer;
+    font-weight: bold;
+}
 
 
 

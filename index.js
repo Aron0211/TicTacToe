@@ -27,6 +27,7 @@ function kattintas(event){
 
 
 
+
 gombElem.addEventListener("click", ujJatekKezdese)
 
 function ujJatekKezdese() {

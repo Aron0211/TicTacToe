@@ -11,18 +11,22 @@ for (let index = 0; index < 9; index++) {
 
 }
 
-function kattintas(event){
-    if(event.target.textContent == ""){
-        if(lepesekSzama % 2 == 0){
+function kattintas(event) {
+    if (event.target.textContent == "") {
+        if (lepesekSzama % 2 == 0) {
             event.target.textContent = "X"
-        }else{
+            event.target.classList.add("X")
+            adottJatekos = "O"
+        } else {
             event.target.textContent = "O"
+            event.target.classList.add("O")
+            adottJatekos = "X"
         }
-        lepesekSzama++
-    }
-    
-}
 
+        lepesekSzama++
+        szoveg.textContent = "Az " + adottJatekosJatekos + " játékos következik!"
+    }
+}
 
 
 

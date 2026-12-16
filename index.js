@@ -24,7 +24,8 @@ function kattintas(event) {
         }
 
         lepesekSzama++
-        szoveg.textContent = "Az " + adottJatekosJatekos + " játékos következik!"
+        szoveg.textContent = "Az " + adottJatekos + " játékos következik!"
+        
     }
 }
 

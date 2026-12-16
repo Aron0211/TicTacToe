@@ -35,6 +35,11 @@ main{
 }
 
 
+.mezo:hover{
+    background-color: rgb(97, 97, 97);
+}
+
+
 
 .felso-bal{
     border-top-left-radius: 10px;

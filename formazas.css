@@ -31,8 +31,6 @@ main {
     cursor: pointer;
     font-weight: bold;
     border: 2.5px solid rgb(184, 184, 184);
-    [data-jel="x"] { color: red; }
-    [data-jel="o"] { color: dodgerblue; }
 }
 
 

@@ -1,9 +1,8 @@
-*{
+* {
     box-sizing: border-box;
 }
 
-
-body{
+body {
     margin: 0;
     padding: 0;
     font-family: 'Outfit', sans-serif;
@@ -11,63 +10,51 @@ body{
     color: white;
 }
 
-main{
+main {
     text-align: center;
 }
 
-
-#mezok-tarolo{
+#mezok-tarolo {
     display: grid;
-    grid-template-columns: 100px 100px 100px;
-    grid-template-rows: 100px 100px 100px;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
     width: 300px;
     margin: auto;
-    
 }
 
-.mezo{
+#mezok-tarolo .mezo {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
     font-size: 2rem;
     cursor: pointer;
     font-weight: bold;
+    border: 2.5px solid rgb(184, 184, 184);
 }
 
 
-.mezo:hover{
+#mezok-tarolo .mezo:nth-child(-n + 3) {
+    border-top: none;
+}
+
+#mezok-tarolo .mezo:nth-child(n + 7) {
+    border-bottom: none;
+}
+
+#mezok-tarolo .mezo:nth-child(3n + 1) {
+    border-left: none;
+}
+
+#mezok-tarolo .mezo:nth-child(3n) {
+    border-right: none;
+}
+
+.mezo:hover {
     background-color: rgb(97, 97, 97);
 }
 
-
-
-.felso-bal{
-    border-top-left-radius: 10px;
-}
-
-.felso-job{
-    border-top-right-radius: 10px;
-}
-
-.also-bal{
-    border-bottom-left-radius: 10px;
-}
-
-.also-job{
-    border-bottom-right-radius: 10px;
-}
-
-
-
-
-
-#mezok-tarolo div{
-    padding: 20px;
-    border: 1px solid white;
-    
-}
-
-#gomb{
+#gomb {
     margin: 20px;
     padding: 15px;
     border: none;
@@ -77,8 +64,7 @@ main{
     cursor: pointer;
 }
 
-
-#gomb:hover{
+#gomb:hover {
     background-color: rgb(97, 97, 97);
     color: rgb(255, 255, 255);
 }
